@@ -1,0 +1,1 @@
+import{da as r,r as i}from"./chunk-QVTSTDAH.js";var n=class o{constructor(){this.options=new i(null)}get(){return this.options.asObservable()}set(t){this.options.next(t)}static{this.\u0275fac=function(e){return new(e||o)}}static{this.\u0275prov=r({token:o,factory:o.\u0275fac,providedIn:"root"})}};export{n as a};

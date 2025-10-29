@@ -1,0 +1,1 @@
+import{a as i}from"./chunk-ET2H7TF7.js";import{a}from"./chunk-XKQMR5P2.js";import{da as t}from"./chunk-QVTSTDAH.js";var o=class e extends a{constructor(){super()}static{this.\u0275fac=function(n){return new(n||e)}}static{this.\u0275prov=t({token:e,factory:e.\u0275fac})}};var r=class extends i{constructor(){super()}};var s=class extends r{};export{o as a,r as b,s as c};

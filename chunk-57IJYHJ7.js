@@ -1,0 +1,1 @@
+import{a as o,b as t,c as i}from"./chunk-LPAYJHTK.js";import{da as e}from"./chunk-QVTSTDAH.js";var n=class r extends i{constructor(){super(),this.items.push(new o("prioridade",[new t("Alta",1),new t("M\xE9dia",2),new t("Baixa",3)]))}static{this.\u0275fac=function(a){return new(a||r)}}static{this.\u0275prov=e({token:r,factory:r.\u0275fac})}};export{n as a};

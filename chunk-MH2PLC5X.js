@@ -1,0 +1,1 @@
+import{pa as r}from"./chunk-QVTSTDAH.js";var a=class t{constructor(){this.can_insert=!0,this.can_edit=!0,this.can_delete=!0}itemDblClick(i,e,...c){let n=i.target;["A","BUTTON","INPUT","LABEL"].some(o=>n.tagName===o||n.closest(o))||e(...c)}static{this.\u0275fac=function(e){return new(e||t)}}static{this.\u0275dir=r({type:t})}};export{a};

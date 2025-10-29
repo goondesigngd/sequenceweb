@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+table {
+    border-collapse: collapse; 
+}
+ 
+table td {
+    border: 1px solid black;
+    padding: 5px;
+    background-color: white;
+}
+ 
+table th {
+    border: 1px solid black;
+    padding: 5px;
+    color: black;
+    background-color: #CCC;
+}
+
+.container-rodape {
+    border-top: 1px solid black;
+    width: 100%;
+}
+
+.data-rodape {
+    width: 50%;
+    float: left;
+    text-align: center;
+}
+
+.pagina-rodape {
+    width: 50%;
+    float: right;
+    text-align: center;
+}
+
+.sistema-rodape {
+    width: 100%;
+    text-align: center;
+}
+
+.content-rodape {
+    width: 100%;
+    text-align: center;
+}
+
+th.money {
+    text-align: right;
+}
+
+th.number {
+    text-align: center;
+}
+
+td.money {
+    text-align: right;
+}
+
+td.number {
+    text-align: center;
+}
+
+.img {
+    max-width: 100px;
+}

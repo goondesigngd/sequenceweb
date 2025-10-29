@@ -1,0 +1,1 @@
+import{Db as a,Eb as s,ac as r,jc as p,na as n}from"./chunk-QVTSTDAH.js";var t=class o{static{this.\u0275fac=function(e){return new(e||o)}}static{this.\u0275cmp=n({type:o,selectors:[["app-evento-cadastro"]],standalone:!0,features:[p],decls:2,vars:0,template:function(e,i){e&1&&(a(0,"p"),r(1,"evento-cadastro works!"),s())},encapsulation:2})}};export{t as default};

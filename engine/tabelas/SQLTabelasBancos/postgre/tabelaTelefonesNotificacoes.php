@@ -1,0 +1,74 @@
+<?php
+
+//#################################################################
+//#################################################################
+//############## INCLUDE DOS ARQUIVOS DO POSTGRE ##################
+//#################################################################
+//#################################################################
+
+$sqlCriaTabela = null;
+$nomeTabela = 'telefonesnotificacoes';
+$campoChave = 'codtelefonenotificacao';
+
+$sqlCriaTabela = ( boolean ) criaTabelas("
+			CREATE TABLE {$obQuery->getSchema($nomeTabela)}(
+			$campoChave 	INTEGER NOT NULL PRIMARY KEY,
+			codtelefone	 	INTEGER NULL,
+			codnotificacao	INTEGER NULL,
+			status			CHARACTER VARYING NULL,
+			ativo	 		BOOLEAN NOT NULL DEFAULT true,
+			descadastro		BOOLEAN NOT NULL DEFAULT false,
+			confirmacao		BOOLEAN NOT NULL DEFAULT false,
+			dataconfirmacao DATE NULL,
+			horaconfirmacao TIME WITHOUT TIME ZONE NOT NULL DEFAULT '00:00:00',
+			reciclar		BOOLEAN NOT NULL DEFAULT true
+			)WITH (
+			  OIDS=FALSE
+			);
+			ALTER TABLE {$obQuery->getSchema($nomeTabela)} OWNER TO $bancoUso;
+");
+
+$sqlInsert = ( boolean ) createIncrementFunctionPG($nomeTabela, $campoChave, $obQuery);
+$sqlInsert = ( boolean ) createIncrementTriggerPG($nomeTabela, $obQuery);
+
+$sqlInsert = ( boolean ) createReferencesConstraitsPG($nomeTabela, "telefones", "codtelefone", "codtelefone", "RESTRICT", "RESTRICT", $obQuery);
+
+$sqlInsert = ( boolean ) createReferencesConstraitsPG($nomeTabela, "notificacoes", "codnotificacao", "codnotificacao", "CASCADE", "CASCADE", $obQuery);
+
+// detela os registros sem referencias
+// $sqlInsert = ( boolean ) criaTabelas("
+// 	DELETE FROM {$obQuery->getSchema('emailsnewsletters')} WHERE codnewsletter NOT IN (
+// 	SELECT codnewsletter FROM {$obQuery->getSchema('newsletters')}  GROUP BY codnewsletter);
+// ");
+
+// $sqlInsert = ( boolean ) criaTabelas("
+// 	ALTER TABLE {$obQuery->getSchema($nomeTabela)} 
+// 	ADD CONSTRAINT emailsnewsletters_codnewsletter_fkey FOREIGN KEY (codnewsletter)
+// 	REFERENCES {$obQuery->getSchema('newsletters')} (codnewsletter) MATCH SIMPLE 
+// 	ON UPDATE RESTRICT ON DELETE CASCADE;
+// ");
+
+$sqlInsert = ( boolean ) criaTabelas("
+			ALTER TABLE {$obQuery->getSchema($nomeTabela)}
+			ADD COLUMN dataenvio DATE NULL  
+	");
+
+$sqlInsert = ( boolean ) criaTabelas("
+            ALTER TABLE {$obQuery->getSchema($nomeTabela)}
+            ADD COLUMN mensagem text NULL
+    ");
+
+$sqlInsert = ( boolean ) criaTabelas("
+			ALTER TABLE {$obQuery->getSchema($nomeTabela)}
+			ADD COLUMN horaenvio TIME WITHOUT TIME ZONE NULL  
+	");
+
+$sqlInsert = ( boolean ) criaTabelas("
+            ALTER TABLE {$obQuery->getSchema($nomeTabela)}
+            ADD COLUMN hash CHARACTER VARYING NULL
+	");
+	
+$sqlInsert = ( boolean ) criaTabelas("
+	ALTER TABLE {$obQuery->getSchema($nomeTabela)}
+	ADD COLUMN providerid CHARACTER VARYING NULL
+");

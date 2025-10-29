@@ -1,0 +1,1 @@
+import{a as r}from"./chunk-DBBUVFSM.js";import{da as o}from"./chunk-QVTSTDAH.js";var c=class t extends r{constructor(){super()}static{this.\u0275fac=function(e){return new(e||t)}}static{this.\u0275prov=o({token:t,factory:t.\u0275fac})}};export{c as a};

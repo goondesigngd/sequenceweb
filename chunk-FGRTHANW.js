@@ -1,0 +1,1 @@
+import{a as e}from"./chunk-KCJQNQBA.js";var r=class extends e{static{this.Tipoendereco_entrega=1}static{this.Tipoendereco_cobranca=2}static{this.Tipoimovel_casa=1}static{this.Tipoimovel_ap=2}static{this.Tipoimovel_sala=3}static{this.Tipoimovel_pav=4}};export{r as a};

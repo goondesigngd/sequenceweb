@@ -1,0 +1,1 @@
+import{pa as e}from"./chunk-QVTSTDAH.js";var i=class t{constructor(){this.can_insert=!0,this.can_edit=!0,this.can_delete=!0}static{this.\u0275fac=function(c){return new(c||t)}}static{this.\u0275dir=e({type:t})}};export{i as a};

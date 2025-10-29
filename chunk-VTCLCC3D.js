@@ -1,0 +1,1 @@
+import{qa as e}from"./chunk-QVTSTDAH.js";var i=class n{transform(r,t){return r&&r.length>t?r.substring(0,t)+"...":r}static{this.\u0275fac=function(t){return new(t||n)}}static{this.\u0275pipe=e({name:"textLength",type:n,pure:!0,standalone:!0})}};export{i as a};

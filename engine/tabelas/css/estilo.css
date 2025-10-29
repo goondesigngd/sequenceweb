@@ -1,0 +1,63 @@
+@CHARSET "ISO-8859-1";
+
+* {
+	font-size: 16px;
+	font-family: verdana;
+	padding: 0;
+	margin: 0;
+}
+
+.global {
+	width: 100%;
+}
+
+.logo {
+	text-align: center;
+}
+
+.formulariosServer {
+	width: 40%;
+	margin: 10px auto;
+	background-color: #b1b2bd;
+	padding: 25px 5px 5px 5px;
+	border: solid 1px #999999;
+}
+
+.formulariosServer input {
+	font-size: 19px;
+	width: 98%;
+	border: none;
+	padding: 5px;
+	margin-bottom: 10px;
+}
+
+.formulariosServer .btgerar {
+	padding: 10px;
+	width: 100%;
+}
+
+.listaSQL table tr th {
+	font-size: 10px;
+	background-color: #b1b2bd;
+	padding: 5px;
+}
+
+.listaSQL {
+	padding: 5px;
+}
+
+.listaSQL table tr td {
+	font-size: 10px;
+	background-color: #b1b2bd;
+	padding: 5px;
+}
+
+.sucesso {
+	font-weight: bold;
+	color: green;
+}
+
+.erro {
+	font-weight: bold;
+	color: red;
+}

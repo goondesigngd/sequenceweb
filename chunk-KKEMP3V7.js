@@ -1,0 +1,1 @@
+import{h as s}from"./chunk-DTC7PWZ5.js";var i=class{static getPermissoes(){return s.getUserPermissions()}static getPermissao(e){return s.getUserPermissions().find(r=>r.permissao==e)}static hasPermissao(e){return s.getUserPermissions().find(r=>r.permissao==e)!==void 0}};export{i as a};
